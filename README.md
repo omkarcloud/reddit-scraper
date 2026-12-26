@@ -18,12 +18,12 @@ Reddit Scraper is a **free and open-source** scraper that gets you **unlimited**
     "title": "I am Barack Obama, President of the United States -- AMA",
     "link": "https://www.reddit.com/r/IAmA/comments/z1c9z/i_am_barack_obama_president_of_the_united_states/",
     "created_at": "2012-08-29T20:01:36Z",
-    "subreddit": { "name": "IAmA", "subscriber_count": 22477891 },
+    "subreddit": { "name": "IAmA", "subscriber_count": 22489336 },
     "author": {
       "username": "PresidentObama",
       "flair": { "text": "Obama" }
     },
-    "stats": { "score": 216179, "upvote_ratio": 0.68, "comment_count": 22719, "crosspost_count": 20 }
+    "stats": { "score": 216186, "upvote_ratio": 0.82, "comment_count": 22710, "crosspost_count": 20 }
   },
   "sort": "top",
   "comments": [
@@ -32,7 +32,7 @@ Reddit Scraper is a **free and open-source** scraper that gets you **unlimited**
       "text": "Are you considering increasing funds to the space program?\n\nEdit: grammar",
       "author": { "username": "ormirian" },
       "created_at": "2012-08-29T20:05:05Z",
-      "stats": { "score": 3042 },
+      "stats": { "score": 3049 },
       "replies": [
         {
           "id": "c60n05h",
@@ -40,12 +40,12 @@ Reddit Scraper is a **free and open-source** scraper that gets you **unlimited**
           "text": "Making sure we stay at the forefront of space exploration is a big priority for my administration. The passing of Neil Armstrong this week is a reminder of the…",
           "author": { "username": "PresidentObama" },
           "created_at": "2012-08-29T20:24:23Z",
-          "stats": { "score": 2531 }
+          "stats": { "score": 2530 }
         }
       ]
     }
   ],
-  "more_comments": { "count": null, "cursor": "eyJjdXIiOiJZMjl0YldWdWRI…" }
+  "more_comments": { "cursor": "eyJ…" }
 }
 ```
 
@@ -78,9 +78,9 @@ curl "http://localhost:8000/posts/comments?post=z1c9z&sort=top&limit=3"
   "post": {
     "id": "z1c9z",
     "title": "I am Barack Obama, President of the United States -- AMA",
-    "subreddit": { "name": "IAmA", "subscriber_count": 22477891 },
+    "subreddit": { "name": "IAmA", "subscriber_count": 22489336 },
     "author": { "username": "PresidentObama" },
-    "stats": { "score": 216183, "upvote_ratio": 0.68, "comment_count": 22719 }
+    "stats": { "score": 216186, "upvote_ratio": 0.82, "comment_count": 22710 }
   },
   "sort": "top",
   "comment_count": 25,
@@ -95,7 +95,7 @@ curl "http://localhost:8000/posts/comments?post=z1c9z&sort=top&limit=3"
       ]
     }
   ],
-  "more_comments": { "count": 76, "cursor": "eyJjdXIiOiJZMjl0…" }
+  "more_comments": { "count": 76, "cursor": "eyJ…" }
 }
 ```
 
@@ -111,7 +111,7 @@ All 40 endpoints are now live at `http://localhost:8000`.
 | Post Details | `/posts/details` | Everything about one post: body, author, score, media |
 | Export Thread | `/posts/comments/export` | A whole thread as one flat list, up to 2,000 comments |
 | Post Media | `/posts/media` | Original images, gallery items, videos with audio |
-| Post Duplicates | `/posts/duplicates` | Every crosspost and repost of the same link |
+| Post Duplicates | `/posts/duplicates` | A post's crossposts and the other posts of the same link |
 | Posts Batch / Subreddits Batch / Users Batch | `/posts/batch`, `/subreddits/batch`, `/users/batch` | Up to 100 posts, subreddits or users in one call |
 | Posts by URL | `/posts/by-url` | Every Reddit post that shared an external link |
 | Comment Details | `/comments/details` | One comment with its parent comments |
@@ -123,7 +123,7 @@ All 40 endpoints are now live at `http://localhost:8000`.
 | Search in Subreddit | `/subreddits/search` | Posts inside one subreddit, sorted and filtered |
 | Subreddit Comments | `/subreddits/comments` | Newest comments, each with its post |
 | Subreddit Insights | `/subreddits/insights` | Posts per day, best posting hours, top flairs and authors |
-| Subreddit Rules / Wiki | `/subreddits/rules`, `/subreddits/wiki` | Rules, and any wiki page as Markdown and HTML |
+| Subreddit Rules / Wiki | `/subreddits/rules`, `/subreddits/wiki` | Rules, and any wiki page as HTML |
 | Similar Subreddits | `/subreddits/similar` | Communities Reddit recommends next to this one |
 | Sticky Post | `/subreddits/sticky` | The pinned post with its top comments |
 | Subreddit Flairs | `/subreddits/flairs` | Post flairs in use, ranked by popularity |
@@ -132,7 +132,7 @@ All 40 endpoints are now live at `http://localhost:8000`.
 | User Posts / Comments / Overview | `/users/posts`, `/users/comments`, `/users/overview` | Full post and comment history, sortable |
 | User Insights / Active Subreddits | `/users/insights`, `/users/active-subreddits` | Where and when a user is most active |
 | User Trophies / Moderated Subreddits | `/users/trophies`, `/users/moderated` | Trophy case, and every subreddit they moderate |
-| Popular / All / Best Posts | `/feeds/popular`, `/feeds/all`, `/feeds/best` | r/popular in 16 countries, r/all, the front page |
+| Popular / All / Best Posts | `/feeds/popular`, `/feeds/all`, `/feeds/best` | r/popular, the site-wide feed, the front page |
 
 ## 🔍 Exploring Parameters
 
